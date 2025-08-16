@@ -1,0 +1,98 @@
+@font-face {
+    font-family: flaticon;
+    src: url(Flaticon.eot);
+    src: url(Flaticon-1.eot) format("embedded-opentype"), url(Flaticon.bin) format("woff2"), url(Flaticon.woff) format("woff"), url(Flaticon-1.bin) format("truetype"), url(Flaticon.svg) format("svg");
+    font-weight: 400;
+    font-style: normal
+}
+
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+    @font-face {
+        font-family: flaticon;
+        src: url(Flaticon.svg) format("svg")
+    }
+}
+
+[class^=flaticon-]:before,
+[class*=" flaticon-"]:before,
+[class^=flaticon-]:after,
+[class*=" flaticon-"]:after {
+    font-family: Flaticon;
+    font-style: normal
+}
+
+.flaticon-email:before {
+    content: "\f100"
+}
+
+.flaticon-call:before {
+    content: "\f101"
+}
+
+.flaticon-clock:before {
+    content: "\f102"
+}
+
+.flaticon-checked:before {
+    content: "\f103"
+}
+
+.flaticon-clipboard:before {
+    content: "\f104"
+}
+
+.flaticon-wipe:before {
+    content: "\f105"
+}
+
+.flaticon-windows:before {
+    content: "\f106"
+}
+
+.flaticon-house:before {
+    content: "\f107"
+}
+
+.flaticon-carpet:before {
+    content: "\f108"
+}
+
+.flaticon-hand-washing:before {
+    content: "\f109"
+}
+
+.flaticon-sprout:before {
+    content: "\f10a"
+}
+
+.flaticon-cost:before {
+    content: "\f10b"
+}
+
+.flaticon-like:before {
+    content: "\f10c"
+}
+
+.flaticon-support:before {
+    content: "\f10d"
+}
+
+.flaticon-team:before {
+    content: "\f10e"
+}
+
+.flaticon-right-quotes-symbol:before {
+    content: "\f10f"
+}
+
+.flaticon-apartment:before {
+    content: "\f110"
+}
+
+.flaticon-bactericide:before {
+    content: "\f111"
+}
+
+.flaticon-bacteria:before {
+    content: "\f112"
+}

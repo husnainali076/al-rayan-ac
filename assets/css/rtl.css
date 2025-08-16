@@ -1,0 +1,737 @@
+body {
+    direction: rtl;
+    text-align: right
+}
+
+.header-top-area .header-right {
+    text-align: left
+}
+
+.header-top-area .header-item ul li i {
+    margin-right: 0;
+    margin-left: 3px
+}
+
+.header-top-area .header-item ul li {
+    margin-right: 0;
+    margin-left: 15px
+}
+
+.header-top-area .header-item ul li:last-child {
+    margin-left: 0
+}
+
+.navbar-light .navbar-brand,
+.navbar-light .navbar-brand:hover {
+    margin-right: 0;
+    margin-left: 10px
+}
+
+.side-nav .cart {
+    margin-right: 0;
+    margin-left: 15px
+}
+
+.side-nav .nav-btn {
+    margin-left: 0px;
+    margin-right: 0px;
+}
+
+.side-nav .cart span {
+    right: unset;
+    left: -4px
+}
+
+.main-nav nav .navbar-nav .nav-item .dropdown-menu {
+    left: unset;
+    right: 0;
+    text-align: right
+}
+
+.main-nav nav .navbar-nav .nav-item .dropdown-menu li .dropdown-menu {
+    right: unset;
+    left: -100%
+}
+
+.banner-content {
+    margin-left: 0;
+    margin-right: auto;
+    padding-right: 0;
+    padding-left: 20px
+}
+
+.banner-content .banner-btn {
+    margin-left: 0;
+    margin-right: 20px
+}
+
+.feature-area .section-title {
+    text-align: right
+}
+
+.feature-area .feature-content ul li {
+    margin-right: 0;
+    margin-left: 30px
+}
+
+.feature-area .feature-img .feature-main img {
+    padding-right: 0;
+    padding-left: 10px;
+    border-right: 0;
+    border-left: 10px solid #116fe5;
+    background: linear-gradient(-74deg, #940507 0%, #ed1c24 100%);
+}
+
+.feature-area .feature-img .feature-main:before {
+    border-left: 0;
+    border-right: 500px solid transparent
+}
+
+.feature-area .feature-content {
+    padding-left: 0;
+    padding-right: 60px
+}
+
+.feature-area .feature-img .feature-inner {
+    /* right:unset; */
+    left: -40px
+}
+
+.process-item .icon span {
+    right: unset;
+    left: -10px
+}
+
+.service-item .service-bottom .cmn-btn {
+    font-size: 18px;
+    padding: 10px 25px 10px 25px;
+    background: linear-gradient(-74deg, #28a745 0%, #33ca53 100%);
+    font-weight: 600;
+    box-shadow: 0px 0px 10px 2px #fbc370;
+}
+
+.service-item .service-top i {
+    right: unset;
+    left: 15px
+}
+
+.project-area .section-title {
+    text-align: right
+}
+
+.project-area .owl-theme .owl-nav {
+    right: unset;
+    left: 0
+}
+
+.project-item .project-bottom .project-btn {
+    right: unset;
+    left: 15px
+}
+
+.project-item:hover .project-bottom .project-btn {
+    right: unset;
+    left: 5px
+}
+
+.virtual-area .virtual-shape img:nth-child(1) {
+    left: unset;
+    right: 0
+}
+
+.virtual-area .virtual-shape img:nth-child(2) {
+    left: unset;
+    right: 0
+}
+
+.virtual-area .virtual-content .section-title {
+    text-align: right
+}
+
+.virtual-area .virtual-content ul li {
+    padding-left: 0;
+    padding-right: 80px;
+    margin-right: 0;
+    margin-left: 10px
+}
+
+.virtual-area .virtual-content ul li:last-child {
+    margin-left: 0
+}
+
+.virtual-area .virtual-content ul li i {
+    left: unset;
+    right: 0
+}
+
+.virtual-area .virtual-content {
+    padding-right: 0;
+    padding-left: 30px;
+    margin-left: 0;
+    margin-right: auto
+}
+
+.testimonial-area .testimonial-item {
+    padding: 40px 20px 40px 65px
+}
+
+.testimonial-area .testimonial-item ul li {
+    margin-right: 0;
+    margin-left: 15px
+}
+
+.testimonial-area .testimonial-item ul li:last-child {
+    margin-left: 0
+}
+
+.testimonial-area .testimonial-item .quote {
+    right: unset;
+    left: 25px
+}
+
+.blog-item .blog-top span {
+    left: unset;
+    right: 0
+}
+
+.footer-item .footer-head h3:before {
+    right: 0;
+    left: unset
+}
+
+.footer-item .footer-service ul li a i {
+    margin-right: 0;
+    margin-left: 2px
+}
+
+.footer-item .footer-info ul li i {
+    left: unset;
+    right: 0
+}
+
+.footer-item .footer-info ul li {
+    padding-left: 0;
+    padding-right: 45px
+}
+
+.footer-item .footer-logo ul li {
+    margin-right: 0;
+    margin-left: 5px
+}
+
+.footer-item .footer-logo ul li:nth-child(4) {
+    margin-left: 0
+}
+
+#toTop {
+    right: unset;
+    left: 0
+}
+
+.back-to-top-btn i {
+    margin-right: 0;
+    margin-left: 10px;
+}
+
+.banner-area-two .banner-content {
+    margin-right: 0
+}
+
+.team-item:before {
+    border-left: 0;
+    border-right: 425px solid transparent
+}
+
+.team-item .team-bottom .team-content {
+    margin-left: 0;
+    margin-right: auto
+}
+
+.team-item .team-bottom ul {
+    left: unset;
+    right: -45px
+}
+
+.support-area .support-wrap .support-content .section-title {
+    text-align: right
+}
+
+.support-area .support-wrap .support-content .form-group .form-control {
+    padding-left: 40px;
+    padding-right: 15px
+}
+
+.support-area .support-wrap .support-content .form-group label {
+    right: unset;
+    left: 15px
+}
+
+.nice-select span {
+    position: absolute;
+    right: 15px
+}
+
+.nice-select:after {
+    right: unset !important;
+    left: 20px !important
+}
+
+.nice-select .option {
+    padding-right: 15px;
+    text-align: right
+}
+
+.feature-area-two .feature-img img:nth-child(4) {
+    right: unset;
+    left: 0
+}
+
+.feature-area-two .feature-img .feature-inner {
+    right: 120px;
+    left: unset
+}
+
+.feature-area-two .feature-content {
+    padding-right: 0
+}
+
+.feature-area-two .feature-img img:nth-child(2) {
+    left: unset;
+    right: 20px
+}
+
+.feature-area-two .feature-img img:nth-child(3) {
+    right: unset;
+    left: 30px
+}
+
+.feature-area-two .feature-img .feature-main img {
+    border: 0
+}
+
+.service-item-two .icon {
+    left: unset;
+    right: 20px
+}
+
+.service-item-two {
+    padding: 25px 100px 25px 8px
+}
+
+.price-item .price-top h3 span {
+    right: unset;
+    left: 5px
+}
+
+.help-area-two .help-item .form-group .form-control {
+    padding-left: 40px;
+    padding-right: 0
+}
+
+.help-area-two .help-item .form-group label {
+    right: unset;
+    left: 0
+}
+
+.help-area-two .help-item .form-group .nice-select span {
+    right: 0
+}
+
+.help-area-two .help-item .form-group .nice-select:after {
+    left: 0 !important
+}
+
+.right-sidebar .search form .form-control {
+    padding-left: 10px;
+    padding-right: 20px
+}
+
+.right-sidebar .search form .btn {
+    right: unset;
+    left: 15px
+}
+
+.right-sidebar .category ul li a i {
+    right: unset;
+    left: 8px
+}
+
+.right-sidebar .category ul li:hover {
+    padding-left: 0;
+    padding-right: 12px
+}
+
+.right-sidebar .related .related-inner ul li:last-child {
+    margin-left: 0;
+    margin-right: 15px
+}
+
+.right-sidebar .newsletter .form-control {
+    padding-left: 10px;
+    padding-right: 20px
+}
+
+.right-sidebar .tags ul li {
+    margin-right: 0;
+    margin-left: 5px
+}
+
+.cart-area .coupon .cmn-btn {
+    left: unset;
+    right: 225px
+}
+
+.cart-area .total {
+    text-align: right
+}
+
+.cart-area .total span {
+    margin-right: 0;
+    margin-left: 10px
+}
+
+.checkout-area .checkout-item .form-group .form-control {
+    padding-left: 10px;
+    padding-right: 15px
+}
+
+.checkout-area .checkout-item h4 {
+    padding-left: 0;
+    padding-right: 25px
+}
+
+.checkout-area .checkout-item h4:before {
+    left: unset;
+    right: 0
+}
+
+.product-details-area .details-item .details-hand .number li:last-child {
+    margin-left: 0;
+    margin-right: 15px
+}
+
+.product-details-area .details-item .details-tabs ul {
+    padding-right: 0
+}
+
+.product-details-area .details-item .details-tabs ul li {
+    margin-right: 0;
+    margin-left: 25px
+}
+
+.product-details-area .details-item .details-tabs ul li:last-child {
+    margin-left: 0
+}
+
+.form-area .form-item .form-group .form-control {
+    padding-left: 10px;
+    padding-right: 20px
+}
+
+.form-area .form-item .form-group {
+    text-align: right
+}
+
+.faq-area .question-side h3:before {
+    left: unset;
+    right: 0
+}
+
+.faq-area .question-side form .form-group .form-control {
+    padding-left: 10px;
+    padding-right: 20px
+}
+
+.faq-area .accordion a:after {
+    right: unset;
+    left: 20px
+}
+
+.service-details-area .details-item .choose ul li i {
+    margin-right: 0;
+    margin-left: 5px
+}
+
+.blog-details-area .details-item .details-img ul li {
+    margin-right: 0;
+    margin-left: 12px
+}
+
+.blog-details-area .details-item .details-img ul li:last-child {
+    margin-left: 0
+}
+
+.blog-details-area .details-item .details-tag span {
+    margin-right: 0;
+    margin-left: 10px
+}
+
+.blog-details-area .details-item .details-tag ul li {
+    margin-right: 0;
+    margin-left: 8px
+}
+
+.blog-details-area .details-item .details-tag ul li:last-child {
+    margin-left: 0
+}
+
+.blog-details-area .details-quote blockquote {
+    padding: 45px 65px 45px 25px;
+    border-left: 0;
+    border-right: 3px solid #fdf288
+}
+
+.blog-details-area .details-quote blockquote i {
+    left: unset;
+    right: 25px
+}
+
+.blog-details-area .details-comment ul li img {
+    left: unset;
+    right: 0
+}
+
+.blog-details-area .details-comment ul li {
+    padding-left: 0;
+    padding-right: 100px
+}
+
+.blog-details-area .details-comment ul li:nth-child(2) {
+    margin-left: 0;
+    margin-right: 70px
+}
+
+.blog-details-area .details-comment ul li a {
+    right: unset;
+    left: 0
+}
+
+.blog-details-area .details-form .form-group .form-control {
+    padding-left: 10px;
+    padding-right: 20px
+}
+
+.contact-area .contact-item .section-title {
+    text-align: right
+}
+
+.contact-area .contact-item .form-group .form-control {
+    padding-left: 10px;
+    padding-right: 20px
+}
+
+.modal.modal-right .modal-dialog {
+    margin: 0 auto 0 0;
+    transform: translate(-100%, 0)
+}
+
+.modal-header .close {
+    padding: 1rem;
+    margin: -1rem auto -1rem -1rem
+}
+
+.modal-body .image-area .col-lg-4 {
+    padding-right: 0;
+    padding-left: 15px;
+    margin-right: 15px;
+    margin-left: -15px
+}
+
+#myModalRight {
+    padding-left: 0 !important
+}
+
+.form-control {
+    text-align: right !important
+}
+
+.product-details-area .details-item .details-tabs .review li {
+    padding-left: 0;
+    padding-right: 90px;
+    margin-left: 0
+}
+
+.product-details-area .details-item .details-tabs .review li img {
+    left: unset;
+    right: 0
+}
+
+@media only screen and (max-width:767px) {
+    .banner-content {
+        margin-left: auto;
+        margin-right: auto;
+        padding-right: 0;
+        padding-left: 0
+    }
+    .header-top-area .header-right {
+        text-align: center
+    }
+    .banner-content .banner-btn {
+        margin-right: 10px
+    }
+    .feature-area .feature-img .feature-inner {
+        left: 0;
+    }
+    .feature-area .feature-img .feature-main:before {
+        display: none
+    }
+    .feature-area .feature-img img:nth-child(3) {
+        display: none
+    }
+    .feature-area .feature-content {
+        padding-right: 0
+    }
+    .feature-area .section-title {
+        text-align: center
+    }
+    .feature-area .feature-content ul li {
+        margin-right: auto;
+        margin-left: auto;
+        text-align: right
+    }
+    .virtual-area .virtual-shape img:nth-child(2) {
+        left: 0;
+        right: 0
+    }
+    .virtual-area .virtual-content {
+        padding-left: 0
+    }
+    .testimonial-area .testimonial-item {
+        padding: 30px 15px 25px
+    }
+    .team-item:before {
+        border-right: 310px solid transparent
+    }
+    .banner-area-two .banner-content {
+        margin-right: auto;
+        margin-left: auto;
+        bottom: 50px;
+    }
+    .service-item-two {
+        padding: 25px 90px 25px 8px
+    }
+    .navbar-area-three .side-nav {
+        right: unset;
+        left: 62px
+    }
+    .cart-area .coupon .cmn-btn {
+        left: 0;
+        right: 0
+    }
+    .cart-area .total {
+        text-align: center
+    }
+    .blog-details-area .details-comment ul li {
+        padding-right: 75px
+    }
+    .blog-details-area .details-comment ul li:nth-child(2) {
+        margin-right: 0
+    }
+    .page-title-area .page-item {
+        margin-top: 100px;
+    }
+}
+
+@media only screen and (min-width:768px) and (max-width:991px) {
+    .header-top-area .header-right {
+        text-align: center
+    }
+    .banner-content {
+        margin-left: auto;
+        margin-right: auto;
+        padding-right: 0;
+        padding-left: 0
+    }
+    .side-nav {
+        right: unset;
+        left: 80px
+    }
+    .feature-area .feature-img .feature-inner {
+        left: 0
+    }
+    .feature-area .feature-content {
+        padding-right: 0
+    }
+    .feature-area .section-title {
+        text-align: center
+    }
+    .feature-area .feature-content ul li {
+        display: block;
+        flex: 0 0 100%;
+        max-width: 100%;
+        font-size: 15px;
+        max-width: 260px;
+        margin-left: auto;
+        margin-right: auto;
+        text-align: right
+    }
+    .offset-sm-3 {
+        margin-left: 0%;
+        margin-right: 25%
+    }
+    .virtual-area .virtual-content {
+        padding-left: 0;
+        margin-right: 0;
+        padding-top: 40px
+    }
+    .project-item .project-bottom h3 {
+        font-size: 18px
+    }
+    .banner-area-two .banner-content {
+        margin-right: auto;
+        margin-left: auto
+    }
+    .cart-area .coupon .cmn-btn {
+        left: 0;
+        right: 0
+    }
+    .cart-area .total {
+        text-align: center
+    }
+    .page-title-area .page-item {
+        margin-top: 35px
+    }
+}
+
+@media only screen and (min-width:992px) and (max-width:1199px) {
+    .banner-content {
+        padding-right: 15px
+    }
+    .virtual-area .virtual-content {
+        padding-left: 15px;
+        padding-right: 15px
+    }
+    .service-item-two h3 {
+        font-size: 18px
+    }
+    .service-item-two {
+        padding: 25px 90px 25px 8px
+    }
+    .team-item:before {
+        border-right: 370px solid transparent
+    }
+    .choose-item h3 {
+        font-size: 20px
+    }
+}
+
+@media only screen and (max-width:991px) {
+    .mobile-nav .logo {
+        left: auto !important;
+        right: 15px !important
+    }
+    .mean-container a.meanmenu-reveal {
+        padding: 5px 0 0 16px;
+        right: auto !important;
+        left: 0 !important;
+    }
+    .mean-container .mean-nav ul li a.mean-expand {
+        text-align: left !important;
+        left: 0;
+        right: auto
+    }
+    .mean-container .mean-nav ul li a {
+        float: right !important;
+        text-align: right !important
+    }
+}
